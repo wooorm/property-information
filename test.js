@@ -458,6 +458,35 @@ test('find', async function (t) {
     })
   })
 
+  await t.test(
+    'should find info regardless of earlier lookups',
+    async function () {
+      /** @type {Array<[string, {attribute: string, property: string}]>} */
+      const cases = [
+        ['dataFoo-bar', {attribute: 'dataFoo-bar', property: 'dataFoo-bar'}],
+        ['data!Foo-bar', {attribute: 'data!Foo-bar', property: 'data!Foo-bar'}],
+        ['foo', {attribute: 'foo', property: 'foo'}]
+      ]
+
+      for (const [attribute, property] of Object.entries(mapping)) {
+        cases.push(
+          [attribute, {attribute, property}],
+          [property, {attribute, property}]
+        )
+      }
+
+      for (const [earlier, earlierExpected] of cases) {
+        for (const [name, expected] of cases) {
+          assert.deepEqual(
+            structuredClone(find(html, earlier)),
+            earlierExpected
+          )
+          assert.deepEqual(structuredClone(find(html, name)), expected)
+        }
+      }
+    }
+  )
+
   await t.test('should find unknown values (#4)', async function () {
     assert.deepEqual(structuredClone(find(html, 'Bar')), {
       attribute: 'Bar',
