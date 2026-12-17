@@ -479,6 +479,22 @@ test('find', async function (t) {
     })
   })
 
+  for (const name of ['constructor', '__proto__']) {
+    await t.test(
+      'should find unknown values that exist on `Object.prototype` (`' +
+        name +
+        '`)',
+      async function () {
+        for (const schema of Object.values(schemas)) {
+          assert.deepEqual(structuredClone(find(schema, name)), {
+            attribute: name,
+            property: name
+          })
+        }
+      }
+    )
+  }
+
   await t.test('should mark known properties as defined', async function () {
     assert.equal(find(html, 'id').defined, true)
   })
