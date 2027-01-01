@@ -120,7 +120,12 @@ const next = [
   'controlslist',
   // Iframe credentialless:
   // https://wicg.github.io/anonymous-iframe/
-  'credentialless'
+  'credentialless',
+  // Event handlers that are not in `html-event-attributes` yet.
+  'onbeforeinput',
+  'oncommand',
+  'onpagereveal',
+  'onpageswap'
 ]
 
 // These are supported by `property-information`,
@@ -142,16 +147,20 @@ const nonStandardSvgAttributes = new Set([
 
   // Event handlers that are not in `svg-event-attributes` yet.
   'onauxclick',
+  'onbeforeinput',
   'onbeforematch',
   'onbeforetoggle',
   'onbeforeunload',
   'onblur',
+  'oncommand',
   'oncontextlost',
   'oncontextmenu',
   'oncontextrestored',
   'onformdata',
   'onlanguagechange',
   'onmessageerror',
+  'onpagereveal',
+  'onpageswap',
   'onrejectionhandled',
   'onscrollend',
   'onsecuritypolicyviolation',

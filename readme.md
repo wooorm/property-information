@@ -738,6 +738,7 @@ console.log(svg.property.unknown)
 | `onActivate`                      | `onactivate`                      | `svg`                   |
 | `onAfterPrint`                    | `onafterprint`                    | `mathml`, `svg`, `html` |
 | `onAuxClick`                      | `onauxclick`                      | `mathml`, `svg`, `html` |
+| `onBeforeInput`                   | `onbeforeinput`                   | `mathml`, `svg`, `html` |
 | `onBeforeMatch`                   | `onbeforematch`                   | `mathml`, `svg`, `html` |
 | `onBeforePrint`                   | `onbeforeprint`                   | `mathml`, `svg`, `html` |
 | `onBeforeToggle`                  | `onbeforetoggle`                  | `mathml`, `svg`, `html` |
@@ -750,6 +751,7 @@ console.log(svg.property.unknown)
 | `onChange`                        | `onchange`                        | `mathml`, `svg`, `html` |
 | `onClick`                         | `onclick`                         | `mathml`, `svg`, `html` |
 | `onClose`                         | `onclose`                         | `mathml`, `svg`, `html` |
+| `onCommand`                       | `oncommand`                       | `mathml`, `svg`, `html` |
 | `onContextLost`                   | `oncontextlost`                   | `mathml`, `svg`, `html` |
 | `onContextMenu`                   | `oncontextmenu`                   | `mathml`, `svg`, `html` |
 | `onContextRestored`               | `oncontextrestored`               | `mathml`, `svg`, `html` |
@@ -799,7 +801,9 @@ console.log(svg.property.unknown)
 | `onOffline`                       | `onoffline`                       | `mathml`, `svg`, `html` |
 | `onOnline`                        | `ononline`                        | `mathml`, `svg`, `html` |
 | `onPageHide`                      | `onpagehide`                      | `mathml`, `svg`, `html` |
+| `onPageReveal`                    | `onpagereveal`                    | `mathml`, `svg`, `html` |
 | `onPageShow`                      | `onpageshow`                      | `mathml`, `svg`, `html` |
+| `onPageSwap`                      | `onpageswap`                      | `mathml`, `svg`, `html` |
 | `onPaste`                         | `onpaste`                         | `mathml`, `svg`, `html` |
 | `onPause`                         | `onpause`                         | `mathml`, `svg`, `html` |
 | `onPlay`                          | `onplay`                          | `mathml`, `svg`, `html` |
