@@ -138,7 +138,26 @@ const nonStandardSvgAttributes = new Set([
   'transform-origin',
 
   // https://github.com/facebook/react/pull/35921.
-  'mask-type'
+  'mask-type',
+
+  // Event handlers that are not in `svg-event-attributes` yet.
+  'onauxclick',
+  'onbeforematch',
+  'onbeforetoggle',
+  'onbeforeunload',
+  'onblur',
+  'oncontextlost',
+  'oncontextmenu',
+  'oncontextrestored',
+  'onformdata',
+  'onlanguagechange',
+  'onmessageerror',
+  'onrejectionhandled',
+  'onscrollend',
+  'onsecuritypolicyviolation',
+  'onslotchange',
+  'onunhandledrejection',
+  'onwheel'
 ])
 
 test('property-information', async function (t) {

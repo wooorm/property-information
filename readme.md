@@ -737,22 +737,22 @@ console.log(svg.property.unknown)
 | `onAbort`                         | `onabort`                         | `mathml`, `svg`, `html` |
 | `onActivate`                      | `onactivate`                      | `svg`                   |
 | `onAfterPrint`                    | `onafterprint`                    | `mathml`, `svg`, `html` |
-| `onAuxClick`                      | `onauxclick`                      | `mathml`, `html`        |
-| `onBeforeMatch`                   | `onbeforematch`                   | `mathml`, `html`        |
+| `onAuxClick`                      | `onauxclick`                      | `mathml`, `svg`, `html` |
+| `onBeforeMatch`                   | `onbeforematch`                   | `mathml`, `svg`, `html` |
 | `onBeforePrint`                   | `onbeforeprint`                   | `mathml`, `svg`, `html` |
-| `onBeforeToggle`                  | `onbeforetoggle`                  | `mathml`, `html`        |
-| `onBeforeUnload`                  | `onbeforeunload`                  | `mathml`, `html`        |
+| `onBeforeToggle`                  | `onbeforetoggle`                  | `mathml`, `svg`, `html` |
+| `onBeforeUnload`                  | `onbeforeunload`                  | `mathml`, `svg`, `html` |
 | `onBegin`                         | `onbegin`                         | `svg`                   |
-| `onBlur`                          | `onblur`                          | `mathml`, `html`        |
+| `onBlur`                          | `onblur`                          | `mathml`, `svg`, `html` |
 | `onCanPlay`                       | `oncanplay`                       | `mathml`, `svg`, `html` |
 | `onCanPlayThrough`                | `oncanplaythrough`                | `mathml`, `svg`, `html` |
 | `onCancel`                        | `oncancel`                        | `mathml`, `svg`, `html` |
 | `onChange`                        | `onchange`                        | `mathml`, `svg`, `html` |
 | `onClick`                         | `onclick`                         | `mathml`, `svg`, `html` |
 | `onClose`                         | `onclose`                         | `mathml`, `svg`, `html` |
-| `onContextLost`                   | `oncontextlost`                   | `mathml`, `html`        |
-| `onContextMenu`                   | `oncontextmenu`                   | `mathml`, `html`        |
-| `onContextRestored`               | `oncontextrestored`               | `mathml`, `html`        |
+| `onContextLost`                   | `oncontextlost`                   | `mathml`, `svg`, `html` |
+| `onContextMenu`                   | `oncontextmenu`                   | `mathml`, `svg`, `html` |
+| `onContextRestored`               | `oncontextrestored`               | `mathml`, `svg`, `html` |
 | `onCopy`                          | `oncopy`                          | `mathml`, `svg`, `html` |
 | `onCueChange`                     | `oncuechange`                     | `mathml`, `svg`, `html` |
 | `onCut`                           | `oncut`                           | `mathml`, `svg`, `html` |
@@ -773,21 +773,21 @@ console.log(svg.property.unknown)
 | `onFocus`                         | `onfocus`                         | `mathml`, `svg`, `html` |
 | `onFocusIn`                       | `onfocusin`                       | `svg`                   |
 | `onFocusOut`                      | `onfocusout`                      | `svg`                   |
-| `onFormData`                      | `onformdata`                      | `mathml`, `html`        |
+| `onFormData`                      | `onformdata`                      | `mathml`, `svg`, `html` |
 | `onHashChange`                    | `onhashchange`                    | `mathml`, `svg`, `html` |
 | `onInput`                         | `oninput`                         | `mathml`, `svg`, `html` |
 | `onInvalid`                       | `oninvalid`                       | `mathml`, `svg`, `html` |
 | `onKeyDown`                       | `onkeydown`                       | `mathml`, `svg`, `html` |
 | `onKeyPress`                      | `onkeypress`                      | `mathml`, `svg`, `html` |
 | `onKeyUp`                         | `onkeyup`                         | `mathml`, `svg`, `html` |
-| `onLanguageChange`                | `onlanguagechange`                | `mathml`, `html`        |
+| `onLanguageChange`                | `onlanguagechange`                | `mathml`, `svg`, `html` |
 | `onLoad`                          | `onload`                          | `mathml`, `svg`, `html` |
 | `onLoadEnd`                       | `onloadend`                       | `html`                  |
 | `onLoadStart`                     | `onloadstart`                     | `mathml`, `svg`, `html` |
 | `onLoadedData`                    | `onloadeddata`                    | `mathml`, `svg`, `html` |
 | `onLoadedMetadata`                | `onloadedmetadata`                | `mathml`, `svg`, `html` |
 | `onMessage`                       | `onmessage`                       | `mathml`, `svg`, `html` |
-| `onMessageError`                  | `onmessageerror`                  | `mathml`, `html`        |
+| `onMessageError`                  | `onmessageerror`                  | `mathml`, `svg`, `html` |
 | `onMouseDown`                     | `onmousedown`                     | `mathml`, `svg`, `html` |
 | `onMouseEnter`                    | `onmouseenter`                    | `mathml`, `svg`, `html` |
 | `onMouseLeave`                    | `onmouseleave`                    | `mathml`, `svg`, `html` |
@@ -807,29 +807,29 @@ console.log(svg.property.unknown)
 | `onPopState`                      | `onpopstate`                      | `mathml`, `svg`, `html` |
 | `onProgress`                      | `onprogress`                      | `mathml`, `svg`, `html` |
 | `onRateChange`                    | `onratechange`                    | `mathml`, `svg`, `html` |
-| `onRejectionHandled`              | `onrejectionhandled`              | `mathml`, `html`        |
+| `onRejectionHandled`              | `onrejectionhandled`              | `mathml`, `svg`, `html` |
 | `onRepeat`                        | `onrepeat`                        | `svg`                   |
 | `onReset`                         | `onreset`                         | `mathml`, `svg`, `html` |
 | `onResize`                        | `onresize`                        | `mathml`, `svg`, `html` |
 | `onScroll`                        | `onscroll`                        | `mathml`, `svg`, `html` |
-| `onScrollEnd`                     | `onscrollend`                     | `mathml`, `html`        |
-| `onSecurityPolicyViolation`       | `onsecuritypolicyviolation`       | `mathml`, `html`        |
+| `onScrollEnd`                     | `onscrollend`                     | `mathml`, `svg`, `html` |
+| `onSecurityPolicyViolation`       | `onsecuritypolicyviolation`       | `mathml`, `svg`, `html` |
 | `onSeeked`                        | `onseeked`                        | `mathml`, `svg`, `html` |
 | `onSeeking`                       | `onseeking`                       | `mathml`, `svg`, `html` |
 | `onSelect`                        | `onselect`                        | `mathml`, `svg`, `html` |
 | `onShow`                          | `onshow`                          | `svg`                   |
-| `onSlotChange`                    | `onslotchange`                    | `mathml`, `html`        |
+| `onSlotChange`                    | `onslotchange`                    | `mathml`, `svg`, `html` |
 | `onStalled`                       | `onstalled`                       | `mathml`, `svg`, `html` |
 | `onStorage`                       | `onstorage`                       | `mathml`, `svg`, `html` |
 | `onSubmit`                        | `onsubmit`                        | `mathml`, `svg`, `html` |
 | `onSuspend`                       | `onsuspend`                       | `mathml`, `svg`, `html` |
 | `onTimeUpdate`                    | `ontimeupdate`                    | `mathml`, `svg`, `html` |
 | `onToggle`                        | `ontoggle`                        | `mathml`, `svg`, `html` |
-| `onUnhandledRejection`            | `onunhandledrejection`            | `mathml`, `html`        |
+| `onUnhandledRejection`            | `onunhandledrejection`            | `mathml`, `svg`, `html` |
 | `onUnload`                        | `onunload`                        | `mathml`, `svg`, `html` |
 | `onVolumeChange`                  | `onvolumechange`                  | `mathml`, `svg`, `html` |
 | `onWaiting`                       | `onwaiting`                       | `mathml`, `svg`, `html` |
-| `onWheel`                         | `onwheel`                         | `mathml`, `html`        |
+| `onWheel`                         | `onwheel`                         | `mathml`, `svg`, `html` |
 | `onZoom`                          | `onzoom`                          | `svg`                   |
 | `opacity`                         | `opacity`                         | `svg`                   |
 | `open`                            | `open`                            | `mathml`, `html`        |
