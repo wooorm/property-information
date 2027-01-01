@@ -6,7 +6,7 @@ import assert from 'node:assert/strict'
 import test from 'node:test'
 import {htmlElementAttributes} from 'html-element-attributes'
 import {htmlEventAttributes} from 'html-event-attributes'
-import {find, html, normalize, svg} from 'property-information'
+import {find, html, mathml, normalize, svg} from 'property-information'
 import {svgElementAttributes} from 'svg-element-attributes'
 import {svgEventAttributes} from 'svg-event-attributes'
 import {aria} from './lib/aria.js'
@@ -147,6 +147,7 @@ test('property-information', async function (t) {
       'find',
       'hastToReact',
       'html',
+      'mathml',
       'normalize',
       'svg'
     ])
@@ -543,6 +544,61 @@ test('html', async function (t) {
         if (nonStandardAttributes.has(info.attribute)) continue
 
         assert.ok(htmlAttributes.includes(info.attribute), info.attribute)
+      }
+    }
+  })
+})
+
+test('mathml', async function (t) {
+  await t.test('should know MathML attributes', async function () {
+    assert.deepEqual(structuredClone(find(mathml, 'columnspan')), {
+      attribute: 'columnspan',
+      number: true,
+      property: 'columnSpan',
+      space: 'mathml'
+    })
+  })
+
+  await t.test('should know `definitionURL`', async function () {
+    for (const name of ['definitionURL', 'definitionUrl', 'definitionurl']) {
+      assert.deepEqual(structuredClone(find(mathml, name)), {
+        attribute: 'definitionURL',
+        property: 'definitionUrl',
+        space: 'mathml'
+      })
+    }
+  })
+
+  await t.test('should know `open` as text', async function () {
+    assert.deepEqual(structuredClone(find(mathml, 'open')), {
+      attribute: 'open',
+      property: 'open',
+      space: 'mathml'
+    })
+  })
+
+  await t.test('should know `width` as a length', async function () {
+    assert.deepEqual(structuredClone(find(mathml, 'width')), {
+      attribute: 'width',
+      property: 'width',
+      space: 'mathml'
+    })
+  })
+
+  await t.test('should know XLink attributes', async function () {
+    assert.deepEqual(structuredClone(find(mathml, 'xlink:href')), {
+      attribute: 'xlink:href',
+      property: 'xLinkHref',
+      space: 'xlink'
+    })
+  })
+
+  await t.test('should name shared properties consistently', async function () {
+    for (const property of Object.keys(mathml.property)) {
+      const normal = normalize(property)
+
+      for (const schema of [html, svg]) {
+        assert.equal(schema.normal[normal] || property, property)
       }
     }
   })

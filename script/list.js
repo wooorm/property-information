@@ -7,11 +7,12 @@ import {xlink} from '../lib/xlink.js'
 import {xml} from '../lib/xml.js'
 import {xmlns} from '../lib/xmlns.js'
 import {aria} from '../lib/aria.js'
+import {mathml} from '../lib/mathml.js'
 import {svg} from '../lib/svg.js'
 import {html} from '../lib/html.js'
 import {merge} from '../lib/util/merge.js'
 
-const schemas = [xml, xlink, xmlns, svg, html, aria]
+const schemas = [xml, xlink, xmlns, mathml, svg, html, aria]
 const all = merge(schemas)
 
 export default function remarkList() {

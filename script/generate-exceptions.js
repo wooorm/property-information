@@ -6,6 +6,7 @@ import fs from 'node:fs/promises'
 import alphaSort from 'alpha-sort'
 import {aria} from '../lib/aria.js'
 import {html} from '../lib/html.js'
+import {mathml} from '../lib/mathml.js'
 import {svg} from '../lib/svg.js'
 import {xlink} from '../lib/xlink.js'
 import {xmlns} from '../lib/xmlns.js'
@@ -27,6 +28,20 @@ for (const [type, map] of Object.entries(reactData)) {
     if (property && react !== property) {
       hastPropertyToReact[property] = react
     }
+  }
+}
+
+// React has no list for MathML but it passes names through.
+// Skip names shared with HTML or SVG: this map is for all spaces, so changing
+// them here would affect those too (such as `fontFamily`, `onClick`).
+for (const [property, info] of Object.entries(mathml.property)) {
+  if (
+    info.space === 'mathml' &&
+    property !== info.attribute &&
+    !(property in html.property) &&
+    !(property in svg.property)
+  ) {
+    hastPropertyToReact[property] = info.attribute
   }
 }
 

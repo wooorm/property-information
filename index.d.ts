@@ -36,7 +36,7 @@ export interface Info {
    * The property is defined by a space;
    * this is the case for values in HTML
    * (including data and ARIA),
-   * SVG, XML, XMLNS, and XLink;
+   * MathML, SVG, XML, XMLNS, and XLink;
    * not defined properties can only be found through `find`.
    */
   defined: boolean
@@ -98,7 +98,7 @@ export interface Schema {
 /**
  * Space of a property.
  */
-export type Space = 'html' | 'svg' | 'xlink' | 'xmlns' | 'xml'
+export type Space = 'html' | 'mathml' | 'svg' | 'xlink' | 'xmlns' | 'xml'
 
 export {find} from './lib/find.js'
 
@@ -110,6 +110,13 @@ export {hastToReact} from './lib/hast-to-react.js'
  * (ARIA, XML, XMLNS, XLink).
  */
 export const html: Schema
+
+/**
+ * `Schema` for MathML,
+ * with info on properties from MathML itself and related embedded spaces
+ * (ARIA, XML, XMLNS, XLink).
+ */
+export const mathml: Schema
 
 export {normalize} from './lib/normalize.js'
 
