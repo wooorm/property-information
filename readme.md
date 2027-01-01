@@ -899,6 +899,7 @@ It also works in Deno and modern browsers.
 | `textAnchor`                      | `text-anchor`                     | `svg`         |
 | `textDecoration`                  | `text-decoration`                 | `svg`         |
 | `textLength`                      | `textLength`                      | `svg`         |
+| `textOverflow`                    | `text-overflow`                   | `svg`         |
 | `textRendering`                   | `text-rendering`                  | `svg`         |
 | `timelineBegin`                   | `timelinebegin`                   | `svg`         |
 | `title`                           | `title`                           | `svg`, `html` |
@@ -939,6 +940,7 @@ It also works in Deno and modern browsers.
 | `viewBox`                         | `viewBox`                         | `svg`         |
 | `viewTarget`                      | `viewTarget`                      | `svg`         |
 | `visibility`                      | `visibility`                      | `svg`         |
+| `whiteSpace`                      | `white-space`                     | `svg`         |
 | `width`                           | `width`                           | `svg`, `html` |
 | `widths`                          | `widths`                          | `svg`         |
 | `wordSpacing`                     | `word-spacing`                    | `svg`         |

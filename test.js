@@ -129,9 +129,6 @@ const nonStandardAttributes = new Set([...legacy, ...custom, ...next])
 
 // Some SVG properties:
 const nonStandardSvgAttributes = new Set([
-  'paint-order',
-  'vector-effect',
-
   // https://github.com/wooorm/svg-element-attributes/commit/dcc7643
   'hatchContentUnits',
   'hatchUnits',
