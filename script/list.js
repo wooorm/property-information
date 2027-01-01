@@ -16,6 +16,8 @@ const all = merge(schemas)
 
 export default function remarkList() {
   /**
+   * Generate the list of properties.
+   *
    * @param {Root} tree
    *   Tree.
    * @returns {undefined}

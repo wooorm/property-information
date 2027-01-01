@@ -50,7 +50,14 @@ await fs.writeFile(
   ].join('\n')
 )
 
-/** @param {string} document */
+/**
+ * Parse names from a section of the React source.
+ *
+ * @param {string} document
+ *   Section.
+ * @returns {Record<string, string>}
+ *   Map of attribute names to React props.
+ */
 function process(document) {
   const re = /\s+(?:'([^']+)'|(\w+)): '([^']+)',/g
   /** @type {Record<string, string>} */
@@ -69,21 +76,13 @@ function process(document) {
       data.aria = {}
       data.aria[key] = map[key]
     } else {
-      /** @type {string | undefined} */
-      let space
-
-      for (const value of ns) {
-        if (key.startsWith(value)) {
-          space = value
-          break
-        }
-      }
+      const space = ns.find((value) => key.startsWith(value))
 
       if (space) {
         // Ignore the ones w/o colon:
-        if (key.includes(':') || key === space) {
-          const dat = data[space] || (data[space] = {})
-          dat[key] = map[key]
+        if (key === space || key.includes(':')) {
+          data[space] ||= {}
+          data[space][key] = map[key]
         }
       } else {
         clean[key] = map[key]

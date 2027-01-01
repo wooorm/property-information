@@ -349,54 +349,54 @@ It also works in Deno and modern browsers.
 | `amplitude`                       | `amplitude`                       | `svg`         |
 | `arabicForm`                      | `arabic-form`                     | `svg`         |
 | `archive`                         | `archive`                         | `html`        |
-| `ariaActiveDescendant`            | `aria-activedescendant`           |               |
-| `ariaAtomic`                      | `aria-atomic`                     |               |
-| `ariaAutoComplete`                | `aria-autocomplete`               |               |
-| `ariaBusy`                        | `aria-busy`                       |               |
-| `ariaChecked`                     | `aria-checked`                    |               |
-| `ariaColCount`                    | `aria-colcount`                   |               |
-| `ariaColIndex`                    | `aria-colindex`                   |               |
-| `ariaColSpan`                     | `aria-colspan`                    |               |
-| `ariaControls`                    | `aria-controls`                   |               |
-| `ariaCurrent`                     | `aria-current`                    |               |
-| `ariaDescribedBy`                 | `aria-describedby`                |               |
-| `ariaDetails`                     | `aria-details`                    |               |
-| `ariaDisabled`                    | `aria-disabled`                   |               |
-| `ariaDropEffect`                  | `aria-dropeffect`                 |               |
-| `ariaErrorMessage`                | `aria-errormessage`               |               |
-| `ariaExpanded`                    | `aria-expanded`                   |               |
-| `ariaFlowTo`                      | `aria-flowto`                     |               |
-| `ariaGrabbed`                     | `aria-grabbed`                    |               |
-| `ariaHasPopup`                    | `aria-haspopup`                   |               |
-| `ariaHidden`                      | `aria-hidden`                     |               |
-| `ariaInvalid`                     | `aria-invalid`                    |               |
-| `ariaKeyShortcuts`                | `aria-keyshortcuts`               |               |
-| `ariaLabel`                       | `aria-label`                      |               |
-| `ariaLabelledBy`                  | `aria-labelledby`                 |               |
-| `ariaLevel`                       | `aria-level`                      |               |
-| `ariaLive`                        | `aria-live`                       |               |
-| `ariaModal`                       | `aria-modal`                      |               |
-| `ariaMultiLine`                   | `aria-multiline`                  |               |
-| `ariaMultiSelectable`             | `aria-multiselectable`            |               |
-| `ariaOrientation`                 | `aria-orientation`                |               |
-| `ariaOwns`                        | `aria-owns`                       |               |
-| `ariaPlaceholder`                 | `aria-placeholder`                |               |
-| `ariaPosInSet`                    | `aria-posinset`                   |               |
-| `ariaPressed`                     | `aria-pressed`                    |               |
-| `ariaReadOnly`                    | `aria-readonly`                   |               |
-| `ariaRelevant`                    | `aria-relevant`                   |               |
-| `ariaRequired`                    | `aria-required`                   |               |
-| `ariaRoleDescription`             | `aria-roledescription`            |               |
-| `ariaRowCount`                    | `aria-rowcount`                   |               |
-| `ariaRowIndex`                    | `aria-rowindex`                   |               |
-| `ariaRowSpan`                     | `aria-rowspan`                    |               |
-| `ariaSelected`                    | `aria-selected`                   |               |
-| `ariaSetSize`                     | `aria-setsize`                    |               |
-| `ariaSort`                        | `aria-sort`                       |               |
-| `ariaValueMax`                    | `aria-valuemax`                   |               |
-| `ariaValueMin`                    | `aria-valuemin`                   |               |
-| `ariaValueNow`                    | `aria-valuenow`                   |               |
-| `ariaValueText`                   | `aria-valuetext`                  |               |
+| `ariaActiveDescendant`            | `aria-activedescendant`           |
+| `ariaAtomic`                      | `aria-atomic`                     |
+| `ariaAutoComplete`                | `aria-autocomplete`               |
+| `ariaBusy`                        | `aria-busy`                       |
+| `ariaChecked`                     | `aria-checked`                    |
+| `ariaColCount`                    | `aria-colcount`                   |
+| `ariaColIndex`                    | `aria-colindex`                   |
+| `ariaColSpan`                     | `aria-colspan`                    |
+| `ariaControls`                    | `aria-controls`                   |
+| `ariaCurrent`                     | `aria-current`                    |
+| `ariaDescribedBy`                 | `aria-describedby`                |
+| `ariaDetails`                     | `aria-details`                    |
+| `ariaDisabled`                    | `aria-disabled`                   |
+| `ariaDropEffect`                  | `aria-dropeffect`                 |
+| `ariaErrorMessage`                | `aria-errormessage`               |
+| `ariaExpanded`                    | `aria-expanded`                   |
+| `ariaFlowTo`                      | `aria-flowto`                     |
+| `ariaGrabbed`                     | `aria-grabbed`                    |
+| `ariaHasPopup`                    | `aria-haspopup`                   |
+| `ariaHidden`                      | `aria-hidden`                     |
+| `ariaInvalid`                     | `aria-invalid`                    |
+| `ariaKeyShortcuts`                | `aria-keyshortcuts`               |
+| `ariaLabel`                       | `aria-label`                      |
+| `ariaLabelledBy`                  | `aria-labelledby`                 |
+| `ariaLevel`                       | `aria-level`                      |
+| `ariaLive`                        | `aria-live`                       |
+| `ariaModal`                       | `aria-modal`                      |
+| `ariaMultiLine`                   | `aria-multiline`                  |
+| `ariaMultiSelectable`             | `aria-multiselectable`            |
+| `ariaOrientation`                 | `aria-orientation`                |
+| `ariaOwns`                        | `aria-owns`                       |
+| `ariaPlaceholder`                 | `aria-placeholder`                |
+| `ariaPosInSet`                    | `aria-posinset`                   |
+| `ariaPressed`                     | `aria-pressed`                    |
+| `ariaReadOnly`                    | `aria-readonly`                   |
+| `ariaRelevant`                    | `aria-relevant`                   |
+| `ariaRequired`                    | `aria-required`                   |
+| `ariaRoleDescription`             | `aria-roledescription`            |
+| `ariaRowCount`                    | `aria-rowcount`                   |
+| `ariaRowIndex`                    | `aria-rowindex`                   |
+| `ariaRowSpan`                     | `aria-rowspan`                    |
+| `ariaSelected`                    | `aria-selected`                   |
+| `ariaSetSize`                     | `aria-setsize`                    |
+| `ariaSort`                        | `aria-sort`                       |
+| `ariaValueMax`                    | `aria-valuemax`                   |
+| `ariaValueMin`                    | `aria-valuemin`                   |
+| `ariaValueNow`                    | `aria-valuenow`                   |
+| `ariaValueText`                   | `aria-valuetext`                  |
 | `as`                              | `as`                              | `html`        |
 | `ascent`                          | `ascent`                          | `svg`         |
 | `async`                           | `async`                           | `html`        |
@@ -820,7 +820,7 @@ It also works in Deno and modern browsers.
 | `rev`                             | `rev`                             | `svg`, `html` |
 | `reversed`                        | `reversed`                        | `html`        |
 | `rightMargin`                     | `rightmargin`                     | `html`        |
-| `role`                            | `role`                            |               |
+| `role`                            | `role`                            |
 | `rotate`                          | `rotate`                          | `svg`         |
 | `rowSpan`                         | `rowspan`                         | `html`        |
 | `rows`                            | `rows`                            | `html`        |

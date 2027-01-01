@@ -577,8 +577,10 @@ test('react', async function (t) {
       assert.ok(schema, type)
 
       for (const normal of Object.keys(data)) {
-        if (reactIgnore.has(normal)) continue
-        assert.ok(normal in schema.normal, type + ': ' + normal)
+        assert.ok(
+          reactIgnore.has(normal) || normal in schema.normal,
+          type + ': ' + normal
+        )
       }
     }
   })

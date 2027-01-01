@@ -23,11 +23,11 @@ const hastPropertyToReact = {}
 for (const [type, map] of Object.entries(reactData)) {
   const info = schemas[type]
 
-  for (const normal of Object.keys(map)) {
+  for (const [normal, react] of Object.entries(map)) {
     if (!info.normal[normal]) {
       reactAdditional.push(normal)
-    } else if (map[normal] !== info.normal[normal]) {
-      hastPropertyToReact[info.normal[normal]] = map[normal]
+    } else if (react !== info.normal[normal]) {
+      hastPropertyToReact[info.normal[normal]] = react
     }
   }
 }
