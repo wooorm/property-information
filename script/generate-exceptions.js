@@ -45,12 +45,18 @@ for (const [property, info] of Object.entries(mathml.property)) {
   }
 }
 
+/** @type {Array<string>} */
+const lowercase = []
 /** @type {Record<string, string>} */
-const toReact = {}
+const other = {}
 const sorted = Object.keys(hastPropertyToReact).sort(alphaSort())
 
 for (const key of sorted) {
-  toReact[key] = hastPropertyToReact[key]
+  if (hastPropertyToReact[key] === key.toLowerCase()) {
+    lowercase.push(key)
+  } else {
+    other[key] = hastPropertyToReact[key]
+  }
 }
 
 await fs.writeFile(
@@ -67,7 +73,13 @@ await fs.writeFile(
     ' *',
     ' * @type {Record<string, string>}',
     ' */',
-    'export const hastToReact = ' + JSON.stringify(toReact, undefined, 2),
+    'export const hastToReact = ' + JSON.stringify(other, undefined, 2),
+    '',
+    'const lowercase = ' + JSON.stringify(lowercase, undefined, 2),
+    '',
+    'for (const property of lowercase) {',
+    '  hastToReact[property] = property.toLowerCase()',
+    '}',
     ''
   ].join('\n')
 )
