@@ -15,8 +15,6 @@ import {reactData} from './react-data.js'
 /** @type {Record<string, Schema>} */
 const schemas = {aria, html, svg, xlink, xmlns, xml}
 
-/** @type {Array<string>} */
-const reactAdditional = []
 /** @type {Record<string, string>} */
 const hastPropertyToReact = {}
 
@@ -24,10 +22,10 @@ for (const [type, map] of Object.entries(reactData)) {
   const info = schemas[type]
 
   for (const [normal, react] of Object.entries(map)) {
-    if (!info.normal[normal]) {
-      reactAdditional.push(normal)
-    } else if (react !== info.normal[normal]) {
-      hastPropertyToReact[info.normal[normal]] = react
+    const property = info.normal[normal]
+
+    if (property && react !== property) {
+      hastPropertyToReact[property] = react
     }
   }
 }
