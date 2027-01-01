@@ -441,6 +441,10 @@ test('find', async function (t) {
     })
   })
 
+  await t.test('should be stateless', async function () {
+    assert.deepEqual(find(html, 'dataFoo-bar'), find(html, 'dataFoo-bar'))
+  })
+
   await t.test('should find unknown data values (#2)', async function () {
     assert.deepEqual(structuredClone(find(html, 'data!Foo-bar')), {
       attribute: 'data!Foo-bar',
