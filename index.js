@@ -10,11 +10,20 @@ import {xml} from './lib/xml.js'
 
 export {hastToReact} from './lib/hast-to-react.js'
 
-export const html = merge([aria, htmlBase, xlink, xmlns, xml], 'html')
+export const html = /* #__PURE__ */ merge(
+  [aria, htmlBase, xlink, xmlns, xml],
+  'html'
+)
 
 export {find} from './lib/find.js'
-export const mathml = merge([aria, mathmlBase, xlink, xmlns, xml], 'mathml')
+export const mathml = /* #__PURE__ */ merge(
+  [aria, mathmlBase, xlink, xmlns, xml],
+  'mathml'
+)
 
 export {normalize} from './lib/normalize.js'
 
-export const svg = merge([aria, svgBase, xlink, xmlns, xml], 'svg')
+export const svg = /* #__PURE__ */ merge(
+  [aria, svgBase, xlink, xmlns, xml],
+  'svg'
+)
