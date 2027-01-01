@@ -480,6 +480,20 @@ test('find', async function (t) {
     })
   })
 
+  await t.test('should find `__proto__`', async function () {
+    assert.deepEqual(structuredClone(find(html, '__proto__')), {
+      attribute: '__proto__',
+      property: '__proto__'
+    })
+  })
+
+  await t.test('should find `constructor`', async function () {
+    assert.deepEqual(structuredClone(find(html, 'constructor')), {
+      attribute: 'constructor',
+      property: 'constructor'
+    })
+  })
+
   await t.test('should mark known properties as defined', async function () {
     assert.equal(find(html, 'id').defined, true)
   })
