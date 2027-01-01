@@ -23,8 +23,8 @@ Info on the properties and attributes of the web platform
   * [`html`](#html)
   * [`normalize(name)`](#normalizename)
   * [`svg`](#svg)
-* [Compatibility](#compatibility)
 * [Support](#support)
+* [Compatibility](#compatibility)
 * [Security](#security)
 * [Related](#related)
 * [Contribute](#contribute)
@@ -32,22 +32,21 @@ Info on the properties and attributes of the web platform
 
 ## What is this?
 
-This package contains lots of info on all the properties and attributes found
-on the web platform.
-It includes data on
-HTML, SVG, ARIA, XML, XMLNS, and XLink.
-The names of the properties follow [hast][github-hast-property-name]’s
-sensible naming scheme.
+This package contains lots of info on all the properties and attributes found on
+the web platform.
+It includes data on HTML, SVG, ARIA, XML, XMLNS, and XLink.
+The names of the properties follow the sensible naming scheme of
+[hast][github-hast-property-name].
 It includes info on what data types attributes hold,
 such as whether they’re booleans or contain lists of space separated numbers.
 
 ## When should I use this?
 
-You can use this package if you’re working with hast,
+You can use this package if you’re working with [hast][github-hast],
 which is an AST for HTML,
 or have goals related to ASTs,
-such as figuring out which properties or attributes are valid,
-or what data types they hold.
+such as figuring out which properties or attributes are valid or what data types
+they hold.
 
 ## Install
 
@@ -59,17 +58,11 @@ install with [npm][npmjs-install]:
 npm install property-information
 ```
 
-In Deno with [`esm.sh`][esmsh]:
-
-```js
-import * as propertyInformation from 'https://esm.sh/property-information@7'
-```
-
 In browsers with [`esm.sh`][esmsh]:
 
 ```html
 <script type="module">
-  import * as propertyInformation from 'https://esm.sh/property-information@7?bundle'
+  import {find, html, svg} from 'https://esm.sh/property-information@7?bundle'
 </script>
 ```
 
@@ -106,14 +99,12 @@ This package exports the identifiers
 [`find`][api-find],
 [`hastToReact`][api-hast-to-react],
 [`html`][api-html],
-[`normalize`][api-normalize],
-and
+[`normalize`][api-normalize], and
 [`svg`][api-svg].
 There is no default export.
-It exports the [TypeScript][] types
+It exports the additional [TypeScript][] types
 [`Info`][api-info],
-[`Schema`][api-schema],
-and
+[`Schema`][api-schema], and
 [`Space`][api-space].
 
 ### `Info`
@@ -133,7 +124,7 @@ Info on a property (TypeScript type).
   *and* another state when not defined
 * `boolean` (`boolean`)
   — the property is a `boolean`
-  (such as `hidden`);
+  (such as `disabled`);
   these properties have an on state when defined and an off state when not
   defined
 * `commaOrSpaceSeparated` (`boolean`)
@@ -182,7 +173,7 @@ Schema for a primary space (TypeScript type).
   properties
 * `property` ([`Record<string, Info>`][api-info])
   — object mapping properties to info
-* `space` (`'html'` or `'svg'`)
+* `space` ([`Space`][api-space] or `undefined`)
   — primary space of the schema
 
 ### `Space`
@@ -223,8 +214,8 @@ properties.
   either the `html` or `svg` export
 * `name` (`string`)
   — an attribute-like or property-like name;
-  it will be passed through
-  [`normalize`][api-normalize] to hopefully find the correct info
+  it will be passed through [`normalize`][api-normalize] to hopefully find the
+  correct info
 
 ###### Returns
 
@@ -253,12 +244,14 @@ console.log(find(html, 'un-Known'))
 
 Special cases for React (`Record<string, string>`).
 
-[`hast`][github-hast] is close to [`React`][github-react]
-but differs in a couple of cases.
+[hast][github-hast] is close to [React][github-react] but differs in a couple of
+cases.
 To get a React property from a hast property,
 check if it is in `hastToReact`.
 If it is,
-use the corresponding value.
+use the corresponding value;
+otherwise,
+use the hast property.
 
 ### `html`
 
@@ -312,13 +305,6 @@ console.log(svg.property.viewBox)
 console.log(svg.property.unknown)
 // => undefined
 ```
-
-## Compatibility
-
-This package is at least compatible with all maintained versions of Node.js.
-As of now,
-that is Node.js 16+.
-It also works in Deno and modern browsers.
 
 ## Support
 
@@ -973,37 +959,47 @@ It also works in Deno and modern browsers.
 
 <!--list end-->
 
+## Compatibility
+
+This package is compatible with maintained versions of Node.js.
+
+When we cut a new major release,
+we drop support for unmaintained versions of Node.
+This means we try to keep the current release line,
+`property-information@7`,
+compatible with Node.js 16.
+
 ## Security
 
 This package is safe.
 
 ## Related
 
+* [`wooorm/aria-attributes`][github-aria-attributes]
+  — list of ARIA attributes
+* [`wooorm/comma-separated-tokens`][github-comma-separated-tokens]
+  — parse/stringify comma separated tokens
+* [`wooorm/html-element-attributes`][github-html-element-attributes]
+  — map of HTML elements to allowed attributes
+* [`wooorm/html-tag-names`][github-html-tag-names]
+  — list of HTML tag names
+* [`wooorm/html-void-elements`][github-html-void-elements]
+  — list of void HTML tag names
+* [`wooorm/mathml-tag-names`][github-mathml-tag-names]
+  — list of MathML tag names
+* [`wooorm/space-separated-tokens`][github-space-separated-tokens]
+  — parse/stringify space separated tokens
+* [`wooorm/svg-element-attributes`][github-svg-element-attributes]
+  — map of SVG elements to allowed attributes
+* [`wooorm/svg-tag-names`][github-svg-tag-names]
+  — list of SVG tag names
 * [`wooorm/web-namespaces`][github-web-namespaces]
   — list of web namespaces
-* [`wooorm/space-separated-tokens`](https://github.com/wooorm/space-separated-tokens)
-  — parse/stringify space separated tokens
-* [`wooorm/comma-separated-tokens`](https://github.com/wooorm/comma-separated-tokens)
-  — parse/stringify comma separated tokens
-* [`wooorm/html-tag-names`](https://github.com/wooorm/html-tag-names)
-  — list of HTML tag names
-* [`wooorm/mathml-tag-names`](https://github.com/wooorm/mathml-tag-names)
-  — list of MathML tag names
-* [`wooorm/svg-tag-names`](https://github.com/wooorm/svg-tag-names)
-  — list of SVG tag names
-* [`wooorm/html-void-elements`](https://github.com/wooorm/html-void-elements)
-  — list of void HTML tag names
-* [`wooorm/svg-element-attributes`](https://github.com/wooorm/svg-element-attributes)
-  — map of SVG elements to allowed attributes
-* [`wooorm/html-element-attributes`](https://github.com/wooorm/html-element-attributes)
-  — map of HTML elements to allowed attributes
-* [`wooorm/aria-attributes`](https://github.com/wooorm/aria-attributes)
-  — list of ARIA attributes
 
 ## Contribute
 
 Yes please!
-See [*How to Contribute to Open Source*][opensource-guide].
+See [How to Contribute to Open Source][opensource-guide-contribute].
 
 ## License
 
@@ -1011,6 +1007,8 @@ See [*How to Contribute to Open Source*][opensource-guide].
 
 Derivative work based on [React][github-react-source] licensed under
 [MIT][github-react-source-license] © Facebook, Inc.
+
+<!-- Definitions -->
 
 [api-find]: #findschema-name
 
@@ -1048,11 +1046,23 @@ Derivative work based on [React][github-react-source] licensed under
 
 [file-license]: license
 
+[github-aria-attributes]: https://github.com/wooorm/aria-attributes
+
+[github-comma-separated-tokens]: https://github.com/wooorm/comma-separated-tokens
+
 [github-gist-esm]: https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c
 
 [github-hast]: https://github.com/syntax-tree/hast
 
 [github-hast-property-name]: https://github.com/syntax-tree/hast#propertyname
+
+[github-html-element-attributes]: https://github.com/wooorm/html-element-attributes
+
+[github-html-tag-names]: https://github.com/wooorm/html-tag-names
+
+[github-html-void-elements]: https://github.com/wooorm/html-void-elements
+
+[github-mathml-tag-names]: https://github.com/wooorm/mathml-tag-names
 
 [github-react]: https://github.com/facebook/react
 
@@ -1060,13 +1070,19 @@ Derivative work based on [React][github-react-source] licensed under
 
 [github-react-source-license]: https://github.com/facebook/react/blob/4632e36/LICENSE
 
+[github-space-separated-tokens]: https://github.com/wooorm/space-separated-tokens
+
+[github-svg-element-attributes]: https://github.com/wooorm/svg-element-attributes
+
+[github-svg-tag-names]: https://github.com/wooorm/svg-tag-names
+
 [github-web-namespaces]: https://github.com/wooorm/web-namespaces
 
 [mozilla-dataset]: https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/dataset
 
 [npmjs-install]: https://docs.npmjs.com/cli/install
 
-[opensource-guide]: https://opensource.guide/how-to-contribute/
+[opensource-guide-contribute]: https://opensource.guide/how-to-contribute/
 
 [section-support]: #support
 

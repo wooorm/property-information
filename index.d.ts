@@ -17,7 +17,7 @@ export interface Info {
   booleanish: boolean
   /**
    * The property is a `boolean`
-   * (such as `hidden`);
+   * (such as `disabled`);
    * these properties have an on state when defined and an off state when not
    * defined.
    */
@@ -90,7 +90,7 @@ export interface Schema {
    */
   property: Record<string, Info>
   /**
-   * Space of the schema.
+   * Primary space of the schema.
    */
   space: Space | undefined
 }

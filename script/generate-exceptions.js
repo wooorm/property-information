@@ -46,7 +46,7 @@ await fs.writeFile(
     '/**',
     ' * Special cases for React (`Record<string, string>`).',
     ' *',
-    ' * `hast` is close to `React` but differs in a couple of cases.',
+    ' * hast is close to React but differs in a couple of cases.',
     ' * To get a React property from a hast property,',
     ' * check if it is in `hastToReact`.',
     ' * If it is, use the corresponding value;',
