@@ -738,9 +738,9 @@ console.log(svg.property.unknown)
 | `onActivate`                      | `onactivate`                      | `svg`                   |
 | `onAfterPrint`                    | `onafterprint`                    | `mathml`, `svg`, `html` |
 | `onAuxClick`                      | `onauxclick`                      | `mathml`, `html`        |
-| `onBeforeMatch`                   | `onbeforematch`                   | `html`                  |
+| `onBeforeMatch`                   | `onbeforematch`                   | `mathml`, `html`        |
 | `onBeforePrint`                   | `onbeforeprint`                   | `mathml`, `svg`, `html` |
-| `onBeforeToggle`                  | `onbeforetoggle`                  | `html`                  |
+| `onBeforeToggle`                  | `onbeforetoggle`                  | `mathml`, `html`        |
 | `onBeforeUnload`                  | `onbeforeunload`                  | `mathml`, `html`        |
 | `onBegin`                         | `onbegin`                         | `svg`                   |
 | `onBlur`                          | `onblur`                          | `mathml`, `html`        |
@@ -812,7 +812,7 @@ console.log(svg.property.unknown)
 | `onReset`                         | `onreset`                         | `mathml`, `svg`, `html` |
 | `onResize`                        | `onresize`                        | `mathml`, `svg`, `html` |
 | `onScroll`                        | `onscroll`                        | `mathml`, `svg`, `html` |
-| `onScrollEnd`                     | `onscrollend`                     | `html`                  |
+| `onScrollEnd`                     | `onscrollend`                     | `mathml`, `html`        |
 | `onSecurityPolicyViolation`       | `onsecuritypolicyviolation`       | `mathml`, `html`        |
 | `onSeeked`                        | `onseeked`                        | `mathml`, `svg`, `html` |
 | `onSeeking`                       | `onseeking`                       | `mathml`, `svg`, `html` |
