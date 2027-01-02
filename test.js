@@ -481,6 +481,16 @@ test('find', async function (t) {
     })
   })
 
+  await t.test(
+    'should not see `datatype` as a data property',
+    async function () {
+      assert.deepEqual(structuredClone(find(html, 'datatype')), {
+        attribute: 'datatype',
+        property: 'datatype'
+      })
+    }
+  )
+
   await t.test('should find unknown values (#3)', async function () {
     assert.deepEqual(structuredClone(find(html, 'foo')), {
       attribute: 'foo',
